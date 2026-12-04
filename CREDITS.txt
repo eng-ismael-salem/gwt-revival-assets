@@ -1,4 +1,4 @@
-Model credits (all models from Sketchfab). All models are licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) except M60A2, which is CC BY-NC (non-commercial use only, https://creativecommons.org/licenses/by-nc/4.0/).
+Model credits (all models from Sketchfab). All models are licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) except M60A2, which is CC BY-NC (non-commercial use only, https://creativecommons.org/licenses/by-nc/4.0/), and super_hellcat, which is an unlicensed rip (see its line).
 models/kpz_70.glb - "MBT-70" by _Muzaev - https://sketchfab.com/3d-models/mbt-70-6aebe7926d954a21b1abd0ca8fbfd5d5 - CC Attribution
 models/m60a2_starship.glb - "M60A2" by 42manako - https://sketchfab.com/3d-models/m60a2-40616d452c9042368a663f9da07afc16 - CC Attribution-NonCommercial (NON-COMMERCIAL USE ONLY). Note: the listing says the model was ripped from the game Combat Mission: Cold War, so its origin may be a game rip.
 models/chieftain_mk5.glb - "Chieftain MK-5 Main Battle Tank" by Muhamad Mirza Arrafi (@MirzaArrafiERV_45) - https://sketchfab.com/3d-models/chieftain-mk-5-main-battle-tank-1afc838ca30c4dac99c15e731d0d2ab8 - CC Attribution
