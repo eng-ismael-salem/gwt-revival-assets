@@ -1,0 +1,9 @@
+Model credits (all models from Sketchfab, licensed CC Attribution 4.0, https://creativecommons.org/licenses/by/4.0/)
+
+models/object_279.glb - "Tank, obj 279 early" by kwyck_art (@kwyckartof) - https://sketchfab.com/3d-models/tank-obj-279-early-861289a8d8884bbca494bf83dc2f4afe - CC Attribution
+models/kpz_70.glb - "MBT-70" by _Muzaev - https://sketchfab.com/3d-models/mbt-70-6aebe7926d954a21b1abd0ca8fbfd5d5 - CC Attribution
+models/m60a2_starship.glb - (pending)
+models/chieftain_mk5.glb - "Chieftain MK-5 Main Battle Tank" by Muhamad Mirza Arrafi (@MirzaArrafiERV_45) - https://sketchfab.com/3d-models/chieftain-mk-5-main-battle-tank-1afc838ca30c4dac99c15e731d0d2ab8 - CC Attribution
+models/fv215b.glb - "FV 215b" by Anatoly Morkovskoy (@zott) - https://sketchfab.com/3d-models/fv-215b-fa8705c90cf94cf1a085ed7e9af80177 - CC Attribution
+models/super_hellcat.glb - "Low Poly M18 Hellcat" by SIpriv (@S1Priv) - https://sketchfab.com/3d-models/low-poly-m18-hellcat-a5c663f8130d4eb094a043ad50497d1e - CC Attribution
+models/t_50.glb - "Tank_T-50-2" by FlashPoint (@FlashPoin) - https://sketchfab.com/3d-models/tank-t-50-2-dbe23bb564be4afc89929174d69b8ff7 - CC Attribution
